@@ -1,0 +1,151 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Poppins,sans-serif;
+}
+
+.app{
+ background:linear-gradient(135deg,#fff7ed,#ffe4e6,#e0f2fe);
+ min-height:100vh;
+ color:#111;
+}
+
+/* NAVBAR */
+
+.navbar{
+ display:flex;
+ justify-content:space-between;
+ padding:20px 60px;
+ background:rgba(255,255,255,.6);
+ backdrop-filter:blur(10px);
+}
+
+.navbar ul{
+ display:flex;
+ gap:30px;
+ list-style:none;
+}
+
+.navbar a{
+ text-decoration:none;
+ color:#111;
+}
+
+/* HERO */
+
+.hero{
+ padding:90px 60px;
+ text-align:center;
+ background:url("https://images.unsplash.com/photo-1511795409834-ef04bbd61622") center/cover;
+ color:white;
+}
+
+.hero button{
+ margin-top:20px;
+ padding:12px 20px;
+ border:none;
+ border-radius:8px;
+ background:#fb7185;
+ color:white;
+ cursor:pointer;
+}
+
+/* FEATURED */
+
+.featured{
+ margin:40px 60px;
+ padding:40px;
+ border-radius:20px;
+ background:rgba(255,255,255,.5);
+ backdrop-filter:blur(15px);
+ text-align: center;
+}
+
+/* EVENTS */
+
+.events{
+ padding:40px 60px;
+}
+
+.search{
+ padding:10px;
+ margin:20px 0;
+ border-radius:8px;
+ border:1px solid #ddd;
+}
+
+.eventGrid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:20px;
+}
+
+.eventCard{
+ padding:20px;
+ border-radius:20px;
+ background:rgba(255,255,255,.6);
+ backdrop-filter:blur(15px);
+ box-shadow:0 10px 30px rgba(0,0,0,.08);
+ transition:.3s;
+}
+
+.eventCard:hover{
+ transform:translateY(-6px);
+}
+
+/* MODAL */
+
+.modalOverlay{
+ position:fixed;
+ inset:0;
+ background:rgba(0,0,0,.4);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+
+.modal{
+ background:white;
+ padding:30px;
+ border-radius:14px;
+ text-align:center;
+}
+
+.closeBtn{
+ margin-top:10px;
+ padding:8px 14px;
+ border:none;
+ background:#fb7185;
+ color:white;
+ border-radius:6px;
+ cursor:pointer;
+}
+.eventCard{
+  height:260px;
+  border-radius:20px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:flex-end;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.overlay{
+  width:100%;
+  padding:20px;
+  color:white;
+  background:linear-gradient(to top,rgba(0,0,0,.7),transparent);
+}
+
+.overlay button{
+  margin-top:10px;
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  background:#fb7185;
+  color:white;
+  cursor:pointer;
+}
